@@ -15,6 +15,8 @@ I build full-stack web apps and tools that help people learn.
 | **[Smart Vacc Card](https://github.com/Youm099/smart-card-vacc)** | Vaccination-card dashboard for clinics to track due and overdue vaccines | React, Tailwind CSS |
 | **[Focus Board](https://github.com/Youm099/focus-board)** | Study and task tracker with categories and a Pomodoro timer | React |
 
+📚 My course labs and assignments are collected in **[cs-coursework](https://github.com/Youm099/cs-coursework)**.
+
 ### 🛠 Tech
 
 **Languages:** JavaScript, TypeScript, Python, C++, SQL
